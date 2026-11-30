@@ -1,0 +1,8 @@
+# Local environment and build artifacts
+.env
+*.log
+.DS_Store
+bin/
+tmp/
+coverage/
+vendor/
